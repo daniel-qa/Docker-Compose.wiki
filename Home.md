@@ -5,6 +5,10 @@
 ```
 docker-compose restart mysql 
 ```
+## 重新部署單一服務
+```
+docker-compose up -d mysql
+```
 
 
 
