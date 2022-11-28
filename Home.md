@@ -1,9 +1,9 @@
 
 ## Docker-compose 指令
 
-* 重啟服務
+## 重啟單一服務
 ```
-
+docker-compose restart mysql 
 ```
 
 
