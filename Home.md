@@ -6,6 +6,12 @@
 docker-compose restart mysql 
 ```
 ## 重新部署單一服務
+
+```
+docker-compose build mysql --nocache
+```
+
+
 ```
 docker-compose up -d mysql
 ```
