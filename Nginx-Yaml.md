@@ -9,8 +9,8 @@ services:
       volumes:
         - ./nginx/nginx.conf:/etc/nginx/nginx.conf
         - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
-      restart: always
       tty: true
+      restart: always
       networks:
         - ironman-net
 
