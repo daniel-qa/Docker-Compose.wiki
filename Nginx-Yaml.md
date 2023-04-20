@@ -6,6 +6,7 @@ services:
       image: nginx
       ports:
         - "80:80"
+      command: "/start.sh"
       volumes:
         - ./nginx/nginx.conf:/etc/nginx/nginx.conf
         - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
