@@ -14,7 +14,7 @@ docker-compose restart mysql
 
 [build](https://docs.docker.com/engine/reference/commandline/compose_build/#options)
 ```
-docker-compose build mysql --nocache
+docker-compose build mysql --no-cache
 ```
 
 如果dockerfile 有改變還是需要把服務 down 掉，再重啟
